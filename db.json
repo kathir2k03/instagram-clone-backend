@@ -1,0 +1,331 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "user": {
+        "id": 101,
+        "username": "royal_challengers_bengaluru",
+        "profile_pic": "/teams/rcb.jpg"
+      },
+      "image" : "/posts/rcb.jpg",
+      "caption": "Beautiful sunset 🌇 #nature",
+      "likes": 120,
+      "comments": [
+        {
+          "user": "alice_wonder",
+          "comment": "Wow! Amazing shot! 📸"
+        },
+        {
+          "user": "mark_92",
+          "comment": "Where is this place?"
+        }
+      ],
+      "timestamp": "2025-02-11T14:30:00Z"
+    },
+    {
+      "id": 2,
+      "user": {
+        "id": 102,
+        "username": "mumbai_indians",
+        "profile_pic": "/teams/mi.jpg"
+      },
+       "image" : "/posts/mi.jpg",
+      "caption": "Coffee time ☕ #morningvibes",
+      "likes": 89,
+      "comments": [
+        {
+          "user": "royal_challengers_bengaluru",
+          "comment": "Looks tasty!"
+        }
+      ],
+      "timestamp": "2025-02-12T09:15:00Z"
+    },
+    {
+      "id": 3,
+      "user": {
+        "id": 103,
+        "username": "chennai_super_kings",
+        "profile_pic": "/teams/csk.jpeg"
+      },
+      "image" : "/posts/csk.webp",
+      "caption": "Exploring the mountains 🏔️",
+      "likes": 230,
+      "comments": [
+        {
+          "user": "mumbai_indians",
+          "comment": "So peaceful 😍"
+        },
+        {
+          "user": "royal_challengers_bengaluru",
+          "comment": "I want to go there!"
+        }
+      ],
+      "timestamp": "2025-02-13T16:45:00Z"
+    },
+    {
+      "id": 4,
+      "user": {
+        "id": 104,
+        "username": "delhi_capitals",
+        "profile_pic": "/teams/dc.jpg"
+      },
+      "image" : "/posts/dc.jpg",
+      "caption": "Delicious burger 🍔",
+      "likes": 150,
+      "comments": [
+        {
+          "user": "alice_wonder",
+          "comment": "Yummy!"
+        }
+      ],
+      "timestamp": "2025-02-14T12:00:00Z"
+    },
+    {
+      "id": 5,
+      "user": {
+        "id": 105,
+        "username": "punjab_kings",
+        "profile_pic": "/teams/pbks.png"
+      },
+      "image" : "/posts/pbks.jpg",
+      "caption": "Workout done 💪",
+      "likes": 310,
+      "comments": [
+        {
+          "user": "mark_92",
+          "comment": "Motivation 🔥"
+        },
+        {
+          "user": "mumbai_indians",
+          "comment": "Great job!"
+        }
+      ],
+      "timestamp": "2025-02-15T18:20:00Z"
+    },
+    {
+      "id": 6,
+      "user": {
+        "id": 106,
+        "username": "gujarat_titans",
+        "profile_pic": "/teams/gt.webp"
+      },
+      "image" : "/posts/gt.jpg",
+      "caption": "Late night coding 💻🔥 #developerlife",
+      "likes": 175,
+      "comments": [
+        {
+          "user": "royal_challengers_bengaluru",
+          "comment": "Respect bro 👏"
+        },
+        {
+          "user": "mumbai_indians",
+          "comment": "Keep grinding!"
+        }
+      ],
+      "timestamp": "2025-02-16T22:10:00Z"
+    },
+    {
+      "id": 7,
+      "user": {
+        "id": 107,
+        "username": "rajasthan_royals",
+        "profile_pic": "/teams/rr.png"
+      },
+      "image" : "/posts/rr.webp",
+      "caption": "Lost in the woods 🌲✨",
+      "likes": 210,
+      "comments": [
+        {
+          "user": "chennai_super_kings",
+          "comment": "Nature at its best!"
+        }
+      ],
+      "timestamp": "2025-02-17T08:25:00Z"
+    },
+    {
+      "id": 8,
+      "user": {
+        "id": 108,
+        "username": "sunrisers_hyderabad ",
+        "profile_pic": "/teams/srh.jpg"
+      },
+      "image" : "/posts/srh.jpg",
+      "caption": "Homemade pasta 🍝❤️",
+      "likes": 134,
+      "comments": [
+        {
+          "user": "delhi_capitals",
+          "comment": "Looks delicious!"
+        },
+        {
+          "user": "alice_wonder",
+          "comment": "Recipe please 😍"
+        }
+      ],
+      "timestamp": "2025-02-18T13:40:00Z"
+    },
+    {
+      "id": 9,
+      "user": {
+        "id": 109,
+        "username": "lucknow_super_giants",
+        "profile_pic": "/teams/lsg.jpg"
+      },
+     "image" : "/posts/lsg.jpg",
+      "caption": "Morning run 🏃‍♂️ #fitness",
+      "likes": 190,
+      "comments": [
+        {
+          "user": "punjab_kings",
+          "comment": "Consistency is key!"
+        }
+      ],
+      "timestamp": "2025-02-19T06:15:00Z"
+    },
+    {
+      "id": 10,
+      "user": {
+        "id": 110,
+        "username": "kolkata_knight_riders",
+        "profile_pic": "/teams/kkr.jpg"
+      },
+      "image" : "/posts/kkr.jpg",
+      "caption": "Feel the music 🎧🎶",
+      "likes": 220,
+      "comments": [
+        {
+          "user": "mumbai_indians",
+          "comment": "My favorite song!"
+        }
+      ],
+      "timestamp": "2025-02-20T19:55:00Z"
+    }    
+  ],
+
+  "switchProfile": [
+     {
+        "id": 102,
+        "username": "mumbai_indians",
+        "profile_pic": "/teams/mi.jpg"
+      }
+  ],
+  "suggestions": [
+    {
+        "id": 102,
+        "username": "mumbai_indians",
+        "profile_pic": "/teams/mi.jpg"
+      },    
+    {
+        "id": 103,
+        "username": "chennai_super_kings",
+        "profile_pic": "/teams/csk.jpeg"
+      },
+      {
+        "id": 104,
+        "username": "delhi_capitals",
+        "profile_pic": "/teams/dc.jpg"
+      },
+     {
+        "id": 105,
+        "username": "punjab_kings",
+        "profile_pic": "/teams/pbks.png"
+      },
+      {
+        "id": 106,
+        "username": "gujarat_titans",
+        "profile_pic": "/teams/gt.webp"
+      },
+      {
+        "id": 107,
+        "username": "rajasthan_royals",
+        "profile_pic": "/teams/rr.png"
+      },
+    {
+        "id": 108,
+        "username": "sunrisers_hyderabad ",
+        "profile_pic": "/teams/srh.jpg"
+      },
+    {
+        "id": 109,
+        "username": "lucknow_super_giants",
+        "profile_pic": "/teams/lsg.jpg"
+      },
+     {
+        "id": 110,
+        "username": "kolkata_knight_riders",
+        "profile_pic": "/teams/kkr.jpg"
+      }
+  ],
+  "storyLists": [
+        {
+        "id": 101,
+        "username": "royal_challengers_bengaluru",
+        "profile_pic": "/teams/rcb.jpg",
+        "image" : "/posts/rcb.jpg",
+         "timestamp": "2025-02-12T09:15:00Z"
+      }, 
+    {
+        "id": 102,
+        "username": "mumbai_indians",
+        "profile_pic": "/teams/mi.jpg",
+        "image" : "/posts/mi.jpg",
+         "timestamp": "2025-02-12T09:15:00Z"
+      },    
+    {
+        "id": 103,
+        "username": "chennai_super_kings",
+        "profile_pic": "/teams/csk.jpeg",
+        "image" : "/posts/csk.webp",
+         "timestamp": "2025-02-12T09:15:00Z"
+      },
+      {
+        "id": 104,
+        "username": "delhi_capitals",
+        "profile_pic": "/teams/dc.jpg",
+        "image" : "/posts/dc.jpg",
+         "timestamp": "2025-02-12T09:15:00Z"
+      },
+     {
+        "id": 105,
+        "username": "punjab_kings",
+        "profile_pic": "/teams/pbks.png",
+        "image" : "/posts/pbks.jpg",
+         "timestamp": "2025-02-12T09:15:00Z"
+      },
+      {
+        "id": 106,
+        "username": "gujarat_titans",
+        "profile_pic": "/teams/gt.webp",
+        "image" : "/posts/gt.jpg",
+         "timestamp": "2025-02-12T09:15:00Z"
+      },
+      {
+        "id": 107,
+        "username": "rajasthan_royals",
+        "profile_pic": "/teams/rr.png",
+        "image" : "/posts/rr.webp",
+         "timestamp": "2025-02-12T09:15:00Z"
+      },
+    {
+        "id": 108,
+        "username": "sunrisers_hyderabad ",
+        "profile_pic": "/teams/srh.jpg",
+        "image" : "/posts/srh.jpg",
+         "timestamp": "2025-02-12T09:15:00Z"
+      },
+    {
+        "id": 109,
+        "username": "lucknow_super_giants",
+        "profile_pic": "/teams/lsg.jpg",
+        "image" : "/posts/lsg.jpg",
+         "timestamp": "2025-02-12T09:15:00Z"
+      },
+     {
+        "id": 110,
+        "username": "kolkata_knight_riders",
+        "profile_pic": "/teams/kkr.jpg",
+        "image" : "/posts/kkr.jpg",
+         "timestamp": "2025-02-12T09:15:00Z"
+      }
+  ]
+}
